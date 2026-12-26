@@ -237,14 +237,6 @@ Jetpack Compose
 * Problem Solving
 * Design Patterns
 * SOLID Principles
-<div align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=shivam20z&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivam20z&layout=compact&theme=tokyonight&hide_border=true" />
-
-<img width="75%" src="https://streak-stats.demolab.com?user=shivam20z&theme=tokyonight&hide_border=true" />
-
-</div>
 
 🤝 Connect With Me
 <div align="center">
